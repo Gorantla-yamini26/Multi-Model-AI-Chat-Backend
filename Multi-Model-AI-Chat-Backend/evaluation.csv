@@ -1,0 +1,9 @@
+
+test_id,expected_behavior,actual_behavior,status,notes
+T01,Unknown provider and blank or oversized prompts are rejected,All three invalid inputs were rejected,PASS,Verified through regression tests
+T02,Two separate histories remain isolated and capped at five turns,Histories remained separate and history was capped at five turns,PASS,Verified through regression tests
+T03,A simulated provider failure is visible and credentials remain outside source,Simulated provider failure was raised and displayed; credentials are stored in .env,PASS,Verified through tests and configuration
+T04,Ordinary mock text returns a normalized response,Mock provider returned the expected response,PASS,Verified through regression tests
+T05,Three simulated stream chunks combine and interrupted stream raises visibly,Chunks combined successfully and interrupted stream raised an error,PASS,Verified through regression tests
+T06,Known tool call succeeds and unknown tool name is rejected,Known tool executed and unknown tool was rejected,PASS,Verified through regression tests
+T07,401 429 and 503 errors are classified appropriately,All three error categories were classified,PASS,Verified through regression tests

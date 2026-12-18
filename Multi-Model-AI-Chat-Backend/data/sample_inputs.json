@@ -1,0 +1,7 @@
+{
+  "ordinary_text": "Explain what an API is in one sentence.",
+  "blank_text": "   ",
+  "oversized_text_length": 4001,
+  "unknown_provider": "not-a-provider",
+  "simulated_failure": "__RAISE_PROVIDER_ERROR__"
+}
