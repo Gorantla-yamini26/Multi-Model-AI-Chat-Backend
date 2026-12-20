@@ -33,7 +33,7 @@ Mock provider                 Gemini API provider
 
 ### Windows PowerShell
 ```powershell
-cd week-02
+cd Multi-Model-AI-Chat-Backend
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
