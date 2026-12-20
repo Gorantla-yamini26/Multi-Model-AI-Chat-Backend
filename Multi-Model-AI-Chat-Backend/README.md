@@ -44,7 +44,7 @@ Open `.env` and set your values:
 ```dotenv
 CHAT_PROVIDER=mock
 GEMINI_API_KEY=
-GEMINI_MODEL=gemini-2.5-flash
+GEMINI_MODEL=gemini-3.5-flash-lite
 ```
 
 Keep `CHAT_PROVIDER=mock` for offline mode. For Gemini mode, add your own key and change `CHAT_PROVIDER=gemini`. Verify that `GEMINI_MODEL` is currently available to your account in the official Gemini model documentation before making the real-provider call.
